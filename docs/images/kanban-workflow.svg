@@ -1,0 +1,38 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="675" rx="32" fill="#0E1014"/>
+  <rect x="44" y="52" width="1112" height="571" rx="24" fill="#161A22" stroke="#C1121F" stroke-opacity="0.24"/>
+  <text x="76" y="112" fill="#F7F8FB" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700">Fluxo Kanban do TradingDesk</text>
+  <text x="76" y="152" fill="#AAB0C0" font-family="Segoe UI, Arial, sans-serif" font-size="24">Escopo local, publicação no GitHub e fechamento técnico com evidência</text>
+  <rect x="76" y="210" width="196" height="320" rx="20" fill="#101319" stroke="#EDEEF2" stroke-opacity="0.08"/>
+  <rect x="290" y="210" width="196" height="320" rx="20" fill="#101319" stroke="#EDEEF2" stroke-opacity="0.08"/>
+  <rect x="504" y="210" width="196" height="320" rx="20" fill="#101319" stroke="#EDEEF2" stroke-opacity="0.08"/>
+  <rect x="718" y="210" width="196" height="320" rx="20" fill="#101319" stroke="#EDEEF2" stroke-opacity="0.08"/>
+  <rect x="932" y="210" width="196" height="320" rx="20" fill="#101319" stroke="#EDEEF2" stroke-opacity="0.08"/>
+  <text x="108" y="258" fill="#F7F8FB" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">Backlog</text>
+  <text x="322" y="258" fill="#F7F8FB" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">Análise</text>
+  <text x="536" y="258" fill="#F7F8FB" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">Execução</text>
+  <text x="750" y="258" fill="#F7F8FB" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">QA</text>
+  <text x="964" y="258" fill="#F7F8FB" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">Concluído</text>
+  <rect x="100" y="298" width="148" height="74" rx="16" fill="#C1121F" fill-opacity="0.16"/>
+  <rect x="314" y="298" width="148" height="74" rx="16" fill="#FFFFFF" fill-opacity="0.05"/>
+  <rect x="528" y="298" width="148" height="74" rx="16" fill="#FFFFFF" fill-opacity="0.05"/>
+  <rect x="742" y="298" width="148" height="74" rx="16" fill="#FFFFFF" fill-opacity="0.05"/>
+  <rect x="956" y="298" width="148" height="74" rx="16" fill="#C1121F" fill-opacity="0.12"/>
+  <text x="118" y="342" fill="#F7F8FB" font-family="Segoe UI, Arial, sans-serif" font-size="21">melhoria</text>
+  <text x="335" y="342" fill="#F7F8FB" font-family="Segoe UI, Arial, sans-serif" font-size="21">spike</text>
+  <text x="548" y="342" fill="#F7F8FB" font-family="Segoe UI, Arial, sans-serif" font-size="21">implementação</text>
+  <text x="771" y="342" fill="#F7F8FB" font-family="Segoe UI, Arial, sans-serif" font-size="21">qa-ctfl</text>
+  <text x="984" y="342" fill="#F7F8FB" font-family="Segoe UI, Arial, sans-serif" font-size="21">validado</text>
+  <text x="102" y="408" fill="#AAB0C0" font-family="Segoe UI, Arial, sans-serif" font-size="19">Templates locais</text>
+  <text x="102" y="438" fill="#AAB0C0" font-family="Segoe UI, Arial, sans-serif" font-size="19">bug, melhoria,</text>
+  <text x="102" y="468" fill="#AAB0C0" font-family="Segoe UI, Arial, sans-serif" font-size="19">requisito, spike,</text>
+  <text x="102" y="498" fill="#AAB0C0" font-family="Segoe UI, Arial, sans-serif" font-size="19">qa-ctfl</text>
+  <text x="318" y="408" fill="#AAB0C0" font-family="Segoe UI, Arial, sans-serif" font-size="19">Escopo em</text>
+  <text x="318" y="438" fill="#AAB0C0" font-family="Segoe UI, Arial, sans-serif" font-size="19">escopo/requisitos</text>
+  <text x="532" y="408" fill="#AAB0C0" font-family="Segoe UI, Arial, sans-serif" font-size="19">Publicação via</text>
+  <text x="532" y="438" fill="#AAB0C0" font-family="Segoe UI, Arial, sans-serif" font-size="19">./escopo.sh enviar</text>
+  <text x="746" y="408" fill="#AAB0C0" font-family="Segoe UI, Arial, sans-serif" font-size="19">Cobertura CTFL,</text>
+  <text x="746" y="438" fill="#AAB0C0" font-family="Segoe UI, Arial, sans-serif" font-size="19">evidência e risco</text>
+  <text x="960" y="408" fill="#AAB0C0" font-family="Segoe UI, Arial, sans-serif" font-size="19">Fechamento com</text>
+  <text x="960" y="438" fill="#AAB0C0" font-family="Segoe UI, Arial, sans-serif" font-size="19">./escopo.sh concluir</text>
+</svg>
