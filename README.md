@@ -6,8 +6,9 @@ Este repositório foi organizado no formato vitrine, com **README + imagens**, p
 
 ---
 
-<img width="900px" src="./docs/images/dashboard-overview.svg" alt="Visão geral do TradingDesk"/>
-<img width="900px" src="./docs/images/kanban-workflow.svg" alt="Fluxo kanban e GitHub do TradingDesk"/>
+<img width="900px" src="./docs/images/tradingdesk-landing.png" alt="Landing pública do TradingDesk"/>
+<img width="900px" src="./docs/images/tradingdesk-dashboard.png" alt="Dashboard autenticado do TradingDesk"/>
+<img width="900px" src="./docs/images/tradingdesk-plans.png" alt="Tela de planos do TradingDesk"/>
 
 ---
 
